@@ -1,0 +1,7 @@
+models/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+data/bank_clean.csv
+data/bank_train.csv
+data/bank_test.csv

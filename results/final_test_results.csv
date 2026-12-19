@@ -1,0 +1,2 @@
+data,accuracy,precision,recall,f1,roc_auc
+Test set,0.863,0.435,0.559,0.489,0.804

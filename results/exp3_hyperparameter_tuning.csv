@@ -1,0 +1,5 @@
+model,best_parameters,best_cv_roc_auc,train_roc_auc,generalization_gap
+Random Forest,"{'model__max_depth': None, 'model__min_samples_leaf': 5, 'model__n_estimators': 200}",0.7924157806345509,0.9461194923469894,0.15370371171243857
+Logistic Regression,{'model__C': 0.1},0.7634749056123776,0.7676949774694064,0.004220071857028773
+KNN,"{'model__n_neighbors': 11, 'model__weights': 'distance'}",0.7281031056004825,1.0,0.2718968943995175
+Decision Tree,"{'model__max_depth': 10, 'model__min_samples_leaf': 5}",0.7136887291800985,0.7685156628891782,0.05482693370907965

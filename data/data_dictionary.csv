@@ -1,0 +1,18 @@
+column,description,dtype,n_unique,unknown_%,examples,known_before_call,use
+age,Client age in years,int64,77,0.0,"min=18, max=95",yes,use
+job,"Type of job (admin., technician, student, ...)",str,12,0.6,"management, technician, entrepreneur, blue-collar",yes,use
+marital,Marital status: married / single / divorced,str,3,0.0,"married, single, divorced",yes,use
+education,Education level: primary / secondary / tertiary,str,4,4.1,"tertiary, secondary, unknown, primary",yes,use
+default,Has credit in default?,str,2,0.0,"no, yes",yes,use
+balance,Average yearly account balance in euros (can be negative),int64,7168,0.0,"min=-8019, max=102127",yes,use
+housing,Has a housing loan?,str,2,0.0,"yes, no",yes,use
+loan,Has a personal loan?,str,2,0.0,"no, yes",yes,use
+contact,Contact type: cellular / telephone,str,3,28.8,"unknown, cellular, telephone",yes,use
+day,Day of the month of the last contact,int64,31,0.0,"min=1, max=31",yes,use
+month,Month of the last contact,str,12,0.0,"may, jun, jul, aug",yes,use
+duration,Duration of the last call in seconds,int64,1573,0.0,"min=0, max=4918",NO - only after the call,DROP (leakage)
+campaign,Number of contacts in this campaign (incl. the last one),int64,48,0.0,"min=1, max=63",yes,use
+pdays,Days since last contact in a previous campaign (-1 = never),int64,559,0.0,"min=-1, max=871",yes,use
+previous,Number of contacts before this campaign,int64,41,0.0,"min=0, max=275",yes,use
+poutcome,Outcome of the previous campaign,str,4,81.7,"unknown, failure, other, success",yes,use
+y,TARGET: subscribed to a term deposit?,str,2,0.0,"no, yes",-,target

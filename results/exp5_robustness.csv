@@ -1,0 +1,9 @@
+data,accuracy,precision,recall,f1,roc_auc
+Clean test set,0.863,0.435,0.559,0.489,0.804
+Missing values 10%,0.852,0.4,0.535,0.458,0.791
+Missing values 30%,0.84,0.356,0.457,0.4,0.751
+Numeric noise 0.1 x std,0.85,0.402,0.569,0.471,0.794
+Numeric noise 0.3 x std,0.803,0.32,0.605,0.418,0.772
+Categorical errors 10%,0.862,0.429,0.528,0.473,0.796
+Shift: more older clients,0.866,0.45,0.571,0.503,0.805
+Only never-contacted clients,0.892,0.393,0.396,0.394,0.766
