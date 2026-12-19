@@ -44,7 +44,10 @@ bank_project/
 11 Exp 3 tuning, under/overfitting · 12 Exp 4 metrics, confusion matrices, threshold · 13 Final test evaluation ·
 14 Error analysis · 15 Exp 5 robustness · 16 Score calibration · 17 Save model · 18 Limitations
 
+## Team
+Alaa Mousa, Dana Salah — repository: https://github.com/alaammoosa/bank-marketing-ml
+
 ## AI-assistance disclosure
-AI tools (Claude) were used to help prepare and write the code, because writing clean, well-structured
-Python code was not covered in the course. All code was run and checked by the team members, who understand
-the results and can reproduce, explain and modify the code.
+We used Claude (an AI assistant) to write the parts of the code we could not write ourselves, because our
+Python skills are limited, and to help organise the report. We ran and checked all results and can explain
+and modify the code.

@@ -1,6 +1,6 @@
 # Individual contribution statement
 
-| Part | Alaa Mousa | [Partner name] |
+| Part | Alaa Mousa | Dana Salah |
 |---|---|---|
 | Dataset selection, problem definition, cost of errors | ✔ | |
 | Data understanding (EDA), leakage checks | ✔ | |
@@ -22,6 +22,6 @@
 
 Both members reviewed the whole project and can explain, reproduce and modify every part.
 
-AI assistance (Claude) was used to help prepare and write the code; this is disclosed in the README.
+AI assistance (Claude) was used to write the parts of the code we could not write ourselves (limited Python skills) and to help organise the report; this is disclosed in the README.
 
 Signatures: ____________________  ____________________
